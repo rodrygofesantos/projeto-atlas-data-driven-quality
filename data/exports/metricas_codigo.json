@@ -1,0 +1,18 @@
+{
+  "arquivos_python": [
+    "src/atlas/__init__.py",
+    "src/atlas/api.py",
+    "src/atlas/cli.py",
+    "src/atlas/config.py",
+    "src/atlas/data_generation.py",
+    "src/atlas/database.py",
+    "src/atlas/main.py",
+    "src/atlas/models.py",
+    "src/atlas/quality/__init__.py",
+    "src/atlas/quality/metrics.py",
+    "src/atlas/schemas.py",
+    "src/atlas/seed.py",
+    "src/atlas/services.py"
+  ],
+  "complexidade": "src/atlas/data_generation.py\n    F 31:0 gerar_registros - A (5)\n    F 121:0 escrever_csv - A (2)\n    F 26:0 _defeitos - A (1)\n    F 94:0 criar_dados_brutos - A (1)\n    F 107:0 preparar_dados - A (1)\n    F 133:0 gerar_arquivos_didaticos - A (1)\nsrc/atlas/config.py\n    C 8:0 Settings - A (1)\nsrc/atlas/main.py\n    F 10:0 create_app - A (2)\nsrc/atlas/schemas.py\n    C 7:0 ORMModel - A (1)\n    C 11:0 ModuloOut - A (1)\n    C 17:0 UsuarioCreate - A (1)\n    C 22:0 UsuarioOut - A (1)\n    C 28:0 SolicitacaoCreate - A (1)\n    C 33:0 SolicitacaoOut - A (1)\n    C 41:0 PagamentoCreate - A (1)\n    C 46:0 PagamentoOut - A (1)\n    C 53:0 NotificacaoCreate - A (1)\n    C 58:0 NotificacaoOut - A (1)\n    C 65:0 ReleaseOut - A (1)\n    C 71:0 DefeitoOut - A (1)\n    C 79:0 RiscoModulo - A (1)\nsrc/atlas/seed.py\n    F 20:0 carregar_dados - B (9)\n    F 120:0 _limpar_tabelas_qualidade - A (2)\n    F 116:0 _severidade - A (1)\n    F 135:0 banco_tem_dados - A (1)\nsrc/atlas/models.py\n    C 10:0 Modulo - A (1)\n    C 18:0 Usuario - A (1)\n    C 26:0 Solicitacao - A (1)\n    C 37:0 Pagamento - A (1)\n    C 46:0 Notificacao - A (1)\n    C 55:0 Evento - A (1)\n    C 64:0 Release - A (1)\n    C 72:0 CommitMetrica - A (1)\n    C 85:0 Defeito - A (1)\n    C 95:0 ExecucaoTeste - A (1)\n    C 106:0 Cobertura - A (1)\n    C 115:0 Incidente - A (1)\n    C 124:0 MetricaRepositorio - A (1)\nsrc/atlas/database.py\n    F 13:0 build_engine - A (4)\n    F 24:0 build_session_factory - A (1)\n    F 28:0 init_database - A (1)\n    F 34:0 get_db - A (1)\n    C 9:0 Base - A (1)\nsrc/atlas/services.py\n    F 9:0 resumo_risco_ultima_release - B (7)\n    F 53:0 total_registros_qualidade - A (2)\nsrc/atlas/api.py\n    F 38:0 criar_usuario - A (2)\n    F 56:0 criar_solicitacao - A (2)\n    F 72:0 criar_pagamento - A (2)\n    F 83:0 criar_notificacao - A (2)\n    F 104:0 listar_defeitos - A (2)\n    F 28:0 health - A (1)\n    F 33:0 listar_modulos - A (1)\n    F 51:0 listar_usuarios - A (1)\n    F 67:0 listar_solicitacoes - A (1)\n    F 94:0 listar_notificacoes - A (1)\n    F 99:0 listar_releases - A (1)\n    F 112:0 resumo_risco - A (1)\nsrc/atlas/cli.py\n    F 9:0 main - A (4)\nsrc/atlas/quality/metrics.py\n    F 1:0 churn - A (3)\n    F 48:0 nivel_risco - A (3)\n    F 8:0 densidade_defeitos - A (2)\n    F 14:0 taxa_escape - A (2)\n    F 20:0 taxa_falha_testes - A (2)\n    F 26:0 indice_didatico_risco - A (1)\n\n64 blocks (classes, functions, methods) analyzed.\nAverage complexity: A (1.625)\n"
+}

@@ -1,0 +1,21 @@
+campo,descricao,tipo,unidade,origem,permite_nulo,classificacao,risco_vazamento,observacoes
+release,Identificador da versão,texto,versão,planejamento,não,dado bruto,baixo,Ordenável pela data da release
+data_release,Data de disponibilização,data,data,planejamento,não,dado bruto,baixo,Formato preparado AAAA-MM-DD
+modulo,Módulo funcional,texto,categoria,repositório,não,dado bruto,baixo,Seis módulos fictícios
+criticidade,Impacto de negócio,texto,categoria,catálogo,não,dado bruto,médio,Não confundir criticidade com defeito
+commits,Quantidade de commits,inteiro,commits,Git,não,dado bruto,baixo,Volume não implica defeito
+linhas_adicionadas,Linhas adicionadas,inteiro,linhas,Git,não,dado bruto,baixo,Base para churn
+linhas_removidas,Linhas removidas,inteiro,linhas,Git,não,dado bruto,baixo,Base para churn
+churn,Soma de linhas adicionadas e removidas,inteiro,linhas,calculado,não,métrica,baixo,Sinal de mudança
+arquivos_alterados,Arquivos modificados,inteiro,arquivos,Git,não,dado bruto,baixo,Amplitude da mudança
+desenvolvedores,Desenvolvedores anônimos envolvidos,inteiro,pessoas,Git,não,dado bruto,médio,Não avaliar indivíduos
+defeitos_pre_release,Defeitos antes da liberação,inteiro,defeitos,gestor de defeitos,não,resultado,médio,Conhecido antes da release
+defeitos_producao,Defeitos após a liberação,inteiro,defeitos,gestor de defeitos,não,resultado,alto,Não usar para prever a mesma release
+cobertura_percentual,Cobertura de testes,decimal,percentual,CI,não,métrica,baixo,Não mede qualidade dos testes
+testes_executados,Testes executados,inteiro,testes,CI,não,dado bruto,baixo,Base para taxas
+testes_falhos,Testes com falha,inteiro,testes,CI,não,dado bruto,baixo,Investigar causa
+testes_instaveis,Testes com resultado inconsistente,inteiro,testes,CI,não,indicador,baixo,Também chamados flaky tests
+complexidade_media,Complexidade ciclomática média,decimal,pontos,análise estática,não,métrica,baixo,Comparar no contexto
+incidentes_30d,Incidentes nos 30 dias após release,inteiro,incidentes,operação,não,resultado,alto,Informação posterior
+defeitos_proxima_release,Defeitos de produção na release seguinte,inteiro,defeitos,derivado,sim,variável-alvo,crítico,Usar apenas como alvo futuro
+

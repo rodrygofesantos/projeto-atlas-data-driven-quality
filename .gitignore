@@ -1,0 +1,16 @@
+.venv/
+.deps/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.env
+var/*.db
+data/exports/*.csv
+!data/exports/.gitkeep

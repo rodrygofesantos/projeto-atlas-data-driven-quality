@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "projeto-atlas-data-driven-quality"
+version = "0.1.0"
+description = "Laboratório didático de Engenharia de Qualidade Orientada por Dados"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+license = "MIT"
+authors = [{ name = "Rodrigo Fernandes dos Santos" }]
+dependencies = [
+  "fastapi>=0.116,<1",
+  "uvicorn[standard]>=0.35,<1",
+  "sqlalchemy>=2.0,<3",
+  "pydantic>=2.11,<3",
+  "pydantic-settings>=2.10,<3",
+  "pandas>=2.2,<4",
+]
+
+[project.optional-dependencies]
+data = [
+  "scikit-learn>=1.7,<2",
+  "matplotlib>=3.10,<4",
+  "seaborn>=0.13,<1",
+  "jupyter>=1.1,<2",
+  "nbformat>=5.10,<6",
+]
+dev = [
+  "httpx>=0.28,<1",
+  "pytest>=8.4,<10",
+  "pytest-cov>=6.2,<8",
+  "ruff>=0.12,<1",
+  "radon>=6,<7",
+]
+
+[project.scripts]
+atlas = "atlas.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q --strict-markers"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.coverage.run]
+source = ["atlas"]
+omit = ["src/atlas/cli.py"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+fail_under = 75
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]  # Depends(...) é o padrão de injeção de dependência do FastAPI.
