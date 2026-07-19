@@ -1,0 +1,31 @@
+name: Dúvida em atividade
+description: Registre uma dúvida reproduzível sem publicar gabaritos.
+title: "[Dúvida] "
+labels: ["duvida"]
+body:
+  - type: dropdown
+    id: unidade
+    attributes:
+      label: Unidade
+      options: ["Unidade I", "Unidade II", "Unidade III"]
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: Informe arquivo, etapa e resultado esperado.
+    validations:
+      required: true
+  - type: textarea
+    id: tentativa
+    attributes:
+      label: O que você tentou?
+      description: Não inclua dados pessoais, segredos ou a resposta completa da atividade.
+    validations:
+      required: true
+  - type: textarea
+    id: erro
+    attributes:
+      label: Erro ou comportamento observado
+
