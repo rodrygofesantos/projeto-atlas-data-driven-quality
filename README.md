@@ -320,6 +320,10 @@ Execute toda a suíte:
 pytest
 ```
 
+Ao final da execução, o pytest cria `reports/relatorio_testes.xml` no formato JUnit. O arquivo
+registra os testes executados, seus resultados e a duração de cada um, sem exigir plugins
+adicionais. Editores e ferramentas de integração contínua conseguem abrir esse formato.
+
 Execute com cobertura:
 
 ```bash
@@ -507,4 +511,3 @@ As referências abaixo são oficiais ou publicações técnicas recentes. Acesso
 
 O código está disponível sob a [Licença MIT](LICENSE). O material é oferecido para fins
 educacionais, sem garantia de adequação a decisões reais de produção.
-

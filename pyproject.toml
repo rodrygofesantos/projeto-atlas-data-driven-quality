@@ -45,7 +45,7 @@ package-dir = { "" = "src" }
 where = ["src"]
 
 [tool.pytest.ini_options]
-addopts = "-q --strict-markers"
+addopts = "-q --strict-markers --junitxml=reports/relatorio_testes.xml"
 testpaths = ["tests"]
 pythonpath = ["src"]
 

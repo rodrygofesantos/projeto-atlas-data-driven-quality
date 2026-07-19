@@ -9,6 +9,8 @@ dist/
 .ruff_cache/
 .coverage
 htmlcov/
+reports/relatorio_testes.html
+reports/relatorio_testes.xml
 .ipynb_checkpoints/
 .env
 var/*.db
