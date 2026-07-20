@@ -12,10 +12,8 @@ incidentes podem apoiar decisões de qualidade — sem transformar correlações
 
 ## Sumário
 
-- [Escolha sua rota](#escolha-sua-rota)
 - [Pré-requisitos](#pré-requisitos)
-- [Instalação rápida](#instalação-rápida)
-- [Instalação passo a passo](#instalação-passo-a-passo)
+- [Instalação](#instalação)
 - [Primeira execução](#primeira-execução)
 - [Banco de dados local](#banco-de-dados-local)
 - [Estrutura do projeto](#estrutura-do-projeto)
@@ -30,35 +28,15 @@ incidentes podem apoiar decisões de qualidade — sem transformar correlações
 - [Referências](#referências)
 - [Licença](#licença)
 
-## Escolha sua rota
+## Pré-requisitos
 
-Este README atende a dois perfis. As rotas usam os mesmos comandos; muda apenas o nível de
-explicação.
-
-### Rota rápida — já tenho experiência
-
-Siga diretamente a [instalação rápida](#instalação-rápida). Em seguida:
-
-1. abra a documentação da API em `http://127.0.0.1:8000/docs`;
-2. execute `pytest --cov=atlas --cov-report=term-missing`;
-3. abra os notebooks na ordem sugerida ou escolha o tema da aula;
-4. consulte `data/dicionario_dados.csv` antes de modelar;
-5. preserve a separação temporal ao utilizar `defeitos_proxima_release`.
-
-### Rota guiada — estou começando ou em transição
-
-Comece em [pré-requisitos](#pré-requisitos) e siga a
-[instalação passo a passo](#instalação-passo-a-passo). Cada etapa explica:
-
-- o que o comando faz;
-- qual resultado esperar;
-- como confirmar que funcionou;
-- o que verificar quando ocorrer um erro.
+O projeto adota um único percurso, organizado em etapas progressivas para toda a turma. Cada
+etapa apresenta o comando, sua finalidade e o resultado esperado. Quem já conhece uma
+ferramenta pode avançar após executar e confirmar o passo, sem pular dependências do
+laboratório.
 
 Você não precisa conhecer FastAPI, SQLite ou ciência de dados antes de iniciar. Conhecimentos
-de programação ajudam, mas as atividades foram organizadas de forma progressiva.
-
-## Pré-requisitos
+de programação ajudam, mas os conceitos necessários são apresentados ao longo do percurso.
 
 | Recurso | Para que serve | Como verificar |
 |---|---|---|
@@ -83,47 +61,7 @@ também pode ser usado: `py -m venv .venv`.
 
 </details>
 
-## Instalação rápida
-
-```bash
-git clone https://github.com/rodrygofesantos/projeto-atlas-data-driven-quality.git
-cd projeto-atlas-data-driven-quality
-python -m venv .venv
-```
-
-Ative o ambiente virtual.
-
-macOS ou Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Windows PowerShell:
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-Instale, gere os dados e inicialize o banco:
-
-```bash
-python -m pip install --upgrade pip
-python -m pip install -e ".[dev,data]"
-python scripts/gerar_dados.py
-python scripts/validar_dados.py
-python scripts/inicializar_banco.py
-```
-
-Execute a API:
-
-```bash
-python -m uvicorn atlas.main:app --reload
-```
-
-Acesse `http://127.0.0.1:8000/docs`.
-
-## Instalação passo a passo
+## Instalação
 
 ### 1. Baixe o repositório
 
