@@ -449,3 +449,9 @@ As referências abaixo são oficiais ou publicações técnicas recentes. Acesso
 
 O código está disponível sob a [Licença MIT](LICENSE). O material é oferecido para fins
 educacionais, sem garantia de adequação a decisões reais de produção.
+
+---
+
+### Continue na trilha
+
+Este repositório faz parte da trilha **Qualidade de Software com IA**. Próximo passo: [projeto-atlas-gestao-atendimentos](https://github.com/rodrygofesantos/projeto-atlas-gestao-atendimentos). Veja todas as trilhas no [perfil do Prof. Rodrigo Fernandes dos Santos](https://github.com/rodrygofesantos).
